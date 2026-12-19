@@ -1,7 +1,9 @@
-i build stuff with ai. mostly things that make other things.
+idea → prototype → put it in front of people → fix what breaks → repeat
 
-- [ai-studio](https://github.com/om2437/Ai-Studio): type a topic, get a full documentary video back. [here's one](https://youtu.be/_GrN9z4VOPw)
-- [jobwatch](https://github.com/om2437/jobwatch): reads 30+ careers pages so i don't have to, and pings me on telegram
-- [case-workbench](https://github.com/om2437/case-workbench-prototype): a nurse's workday, redesigned
+that's basically it. usually there's some ai in there.
 
-python · js · whatever the problem needs
+- [ai-studio](https://github.com/om2437/Ai-Studio): topic in, documentary out. [proof](https://youtu.be/_GrN9z4VOPw)
+- [jobwatch](https://github.com/om2437/jobwatch): stalks 30+ careers pages so i don't have to. pings me on telegram
+- [case-workbench](https://github.com/om2437/case-workbench-prototype): took a nurse's chaotic workday and made it make sense
+
+python · js · whatever gets it working
